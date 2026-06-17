@@ -1,0 +1,22 @@
+# Dataset (too large / not needed in repo)
+PlantVillage/PlantVillage/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+frontend/node_modules/
+mobile-app/node_modules/
+
+# OS
+.DS_Store
+desktop.ini
+Thumbs.db
